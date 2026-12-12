@@ -113,6 +113,8 @@ The findings can help management make better decisions about January–March mar
 
 WsCube Tech – YouTube Tutorial.
 
+## LinkedIn Post: ![LinkedIn Post link](https://lnkd.in/p/dG72U-9A)
+
 This is a tutorial-guided practice project developed to learn Power BI, dashboard creation, KPI analysis and business problem-solving.
 
 ## 11. Project Status
