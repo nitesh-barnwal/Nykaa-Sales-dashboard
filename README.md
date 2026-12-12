@@ -6,6 +6,10 @@ This project focuses on analysing customer purchasing behaviour and repeat purch
 
 The objective is to understand why new customers are not returning for a second purchase and identify opportunities to improve customer retention.
 
+## Dashboard Preview
+
+![Nykaa Dashboard](Screenshots/Nykaa_Dashboard.png)
+
 ## 2. Business Problem
 
 New customers are not placing a second order.
